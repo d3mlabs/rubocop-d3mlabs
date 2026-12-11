@@ -8,7 +8,7 @@
 require "dev/deps"
 
 Dev::Deps.define do
-  ruby "4.0.6"
+  ruby "4.0.6", tap: "d3mlabs/d3mlabs"
 
   # Runtime — the gem's own dependencies, mirrored in rubocop-d3mlabs.gemspec
   # until dev renders the gemspec (d3mlabs/dev#71). Declaring them here is
