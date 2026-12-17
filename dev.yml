@@ -6,6 +6,14 @@ targets:
     desc: The gem (rubocop.yml and its runtime dependencies)
     builder: gem build rubocop-d3mlabs.gemspec --output "$DEV_STAGE/rubocop-d3mlabs.gem"
     packager: as-is
+# ai-commands.yml runs on ai-flow's agent role (its `runs-on` lives in the
+# reusable workflow), so the reference is this repo's to declare: it is what
+# lets `dev runner status` read the agent family as granted from this
+# checkout, and bare `dev runner grant --role agent` name the lane without
+# an address. A reference carries `from:` alone — the shape (labels, group,
+# pins) is ai-flow's, read at its series tag.
+runner_roles:
+  agent: { from: d3mlabs/ai-flow }
 # `dev up` needs no entry: the builtin installs the locked toolchain and gems
 # from dependencies.rb.
 commands:
