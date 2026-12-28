@@ -51,15 +51,24 @@ bundler:
 gh:
   ai-flow:
     group: build
-    version: v1.1.2
-    source: 0b19a372029d4df04fe663b61bc436fc0178c43a
+    version: v1.2.13
+    source: 01e4c72aa15be9f1f8f03b6c520b7d9d4ff223ff
     repo: d3mlabs/ai-flow
-    commit: 0b19a372029d4df04fe663b61bc436fc0178c43a
+    commit: 01e4c72aa15be9f1f8f03b6c520b7d9d4ff223ff
     assets:
-    - name: ai-flow-1.1.2.zip
-      size: 194869
-      sha256: e6213c5f337617d5356b062d6d63643be59c12870e670eade54c5881670b4cd7
+    - name: ai-flow-1.2.13.release.json
+      size: 345
+      sha256: 7de3d06b2a89fec1f953951e9f021b2944fa7d44b1195918888531a83d623501
+    - name: ai-flow-1.2.13.zip
+      size: 207421
+      sha256: 4e203731a86f384d28aeadc42caca1cf39fe5da00719135994e0eebaa7e8a060
+    - name: ai-flow-roles-1.2.13.release.json
+      size: 1752
+      sha256: 2be4949402b0c5a85d3924d0aab4392e384082eb802a51df44b89e0518790314
+    - name: ai-flow-roles-1.2.13.zip
+      size: 522
+      sha256: 9f5357dc632e01bd4b57035fd1eb6b95a39ff928b434164296341153767e072b
     - name: release.json
-      size: 397
-      sha256: 20c6c15dd1bfba60d5a271cf00742d3f2c169785ed4655d082411556a91691bc
+      size: 2122
+      sha256: cd1bc8c1d142585af692a02b175b08a13db67cb9594799b021af2fed3f0e7919
     asset_pattern: ai-flow-*.zip
